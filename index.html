@@ -7,7 +7,7 @@
 <title>Keystone Pines | Dog-Friendly 2-Bedroom Condo in Keystone, CO</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Dog-friendly 2-bedroom, 2-bath condo at The Pines in Keystone, Colorado. Sleeps 6, free resort shuttle, indoor pool, hot tubs and sauna. Book direct with the owner.">
-<!-- PRE-LAUNCH: remove this robots line once license and booking are in place -->
+<!-- PRE-LAUNCH: remove this robots line once the license number is in place -->
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://keystonepines.com/">
 <meta property="og:url" content="https://keystonepines.com/">
@@ -71,7 +71,7 @@ header .btn{min-height:44px;padding:0 20px;white-space:nowrap}
 .book{background:var(--frost)}
 .book .w{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,5vw,72px);align-items:start}
 .book ul{padding-left:20px;margin-top:20px}.book li{margin-bottom:10px}
-#widget{background:#fff;border-radius:10px;padding:clamp(24px,4vw,44px);min-height:360px;display:grid;align-content:center;gap:12px;border:2px dashed #8fa89c}
+#widget{min-width:0;min-height:360px}#widget iframe{display:block;width:100%;border:0}
 .know{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(28px,6vw,88px);margin-top:36px}
 .know p{color:var(--soft);margin-top:6px;max-width:58ch}
 .gal,.sea{padding-top:0}.pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}.pics figure{aspect-ratio:4/3;overflow:hidden;border-radius:8px}.four{grid-template-columns:repeat(4,minmax(0,1fr))}.four figure{aspect-ratio:3/4}.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}.g figure{aspect-ratio:4/3;overflow:hidden;border-radius:8px}.g .big{grid-column:1/-1;aspect-ratio:2/1}
@@ -127,12 +127,15 @@ footer dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px}footer dt{col
 <section class="sea"><div class="w"><h2>Snow, creeks and fall color</h2><div class="pics four"><figure><img src="img/keystone-colorado-snowy-pines.jpg" alt="Snow-covered pines under a blue sky" width="700" height="933" loading="lazy"></figure><figure><img src="img/keystone-colorado-mountain-creek.jpg" alt="Mountain creek running through green forest" width="700" height="933" loading="lazy"></figure><figure><img src="img/colorado-fall-aspens.jpg" alt="Golden aspens on a mountainside in fall" width="700" height="933" loading="lazy"></figure><figure><img src="img/fox-in-the-snow-keystone.jpg" alt="Fox walking through the snow among pines" width="700" height="933" loading="lazy"></figure></div></div></section>
 
 <section class="book" id="book"><div class="w"><div><h2>Book direct with the owner</h2>
-<p style="margin-top:18px">Online booking opens soon. You'll be able to check open dates, see the total price and pay right here.</p></div>
-<!-- LAUNCH: restore with the widget, once the direct markup in Hospitable is set to -10%. Heading: Book direct and pay less
-<ul><li>A lower nightly rate than the same dates on Airbnb</li><li>Live availability, so the dates you see are open</li><li>Secure card payment at checkout</li><li>You deal with the owner from start to finish</li></ul> -->
-<!-- HOSPITABLE BOOKING WIDGET: replace everything inside #widget with the code from
-     Hospitable > Direct Bookings > Website > Copy widget code, then remove the dashed border on #widget. -->
-<div id="widget"><h3>Booking opens soon</h3><p>The calendar with live dates and prices will be here.</p></div>
+<!-- LAUNCH: once the direct markup in Hospitable is set to -10%, change the heading to "Book direct and pay less" and add the bullet "A lower nightly rate than the same dates on Airbnb" -->
+<ul><li>Live availability, so the dates you see are open</li><li>Secure card payment at checkout</li><li>You deal with the owner from start to finish</li></ul></div>
+<!-- Hospitable booking widget -->
+<div id="widget"><script
+  src="https://cdn.hsptb.com/direct-booking-widget/widget-loader.prod.js"
+  data-site-uuid="a38a6c9c-8002-4599-aaa1-3c80918bf5c9"
+  data-property-id="2322613"
+  data-theme="multi">
+</script><noscript>Turn on JavaScript to see open dates and prices.</noscript></div>
 </div></section>
 
 <section id="know"><div class="w"><h2>Good to know before you book</h2><div class="know">
