@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://keystonepines.com/sitemap.xml
