@@ -1,5 +1,26 @@
 {
   "headers": [
-    {"source": "/(img|fonts)/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=2592000"}]}
+    {
+      "source": "/(img|fonts)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "keystonepines-site.vercel.app"
+        }
+      ],
+      "destination": "https://keystonepines.com/:path*",
+      "permanent": true
+    }
   ]
 }
