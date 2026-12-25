@@ -12,14 +12,25 @@
   ],
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [
         {
           "type": "host",
-          "value": "keystonepines-site.vercel.app"
+          "value": "(keystonepines-site|keystone-pines)\\.vercel\\.app"
         }
       ],
-      "destination": "https://keystonepines.com/:path*",
+      "destination": "https://keystonepines.com/",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(keystonepines-site|keystone-pines)\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://keystonepines.com/$1",
       "permanent": true
     }
   ]
